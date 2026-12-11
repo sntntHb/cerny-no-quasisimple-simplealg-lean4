@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Verify Lean 4](https://github.com/sntntHb/cerny-no-quasisimple-simplealg-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/cerny-no-quasisimple-simplealg-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) negative resolution of **Remark 4.10 (`rem:quasisimple-simplealg`)** from Emanuele Rodaro and Riccardo Venturi, *Structure of Possible Minimal Counterexamples to the Černý Conjecture* (`arXiv:2612.02285`, December 1, 2026; `MATH-10534`).
 

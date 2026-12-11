@@ -1,0 +1,23 @@
+{
+  "title": "No Quasi-Simple Automaton Has Simple Synchronized Algebra (arXiv:2612.02285)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) negative resolution of Remark 4.10 (rem:quasisimple-simplealg) from Emanuele Rodaro and Riccardo Venturi, Structure of Possible Minimal Counterexamples to the Černý Conjecture (arXiv:2612.02285, December 1, 2026; MATH-10534).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.02285",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
